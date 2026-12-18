@@ -6,6 +6,8 @@
 
 Обсудить задачу: [личный Telegram @askjjkk](https://t.me/askjjkk) или [askjjkk03@gmail.com](mailto:askjjkk03@gmail.com). Проекты и заметки о разработке: [Telegram-канал askjjkkproject](https://t.me/askjjkkproject).
 
+По заказам на сайты, доработки и аудит можно также написать на [рабочий Telegram Dream Studio](https://t.me/dreamstudio_web).
+
 ## Что есть на сайте
 
 - Процедурное кристаллическое поле: 2304 объекта на компьютере и 1152 на телефоне, собственные GLSL-шейдеры, туман и движение камеры при прокрутке.
